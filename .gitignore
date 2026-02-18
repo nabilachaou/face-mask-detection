@@ -1,0 +1,27 @@
+# Environnement virtuel
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/
+data/
+
+# Model files lourds
+*.h5
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
